@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despre Noi - PulseReach Marketing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">PulseReach</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Intro</a></li>
+                <li><a href="despre.html" class="active">Despre Noi</a></li>
+                <li><a href="servicii.html">Servicii</a></li>
+                <li><a href="tarife.html">Tarife</a></li>
+                <li><a href="portofoliu.html">Portofoliu</a></li>
+                <li><a href="echipa.html">Echipa</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Povestea Start-up-ului Nostru</h1>
+        <p>Fondată în 2026 în București, compania PulseReach Marketing a pornit din dorința de a oferi antreprenorilor la început de drum acces la campanii de promovare transparente și eficiente. Ne bazăm deciziile pe indicatori de performanță (KPI) clari, optimizând fiecare leu investit în bugetele de publicitate.</p>
+        <p>Misiunea noastră este să eliminăm incertitudinea din marketingul online și să oferim partenerilor noștri rapoarte clare privind rentabilitatea investiției (ROI).</p>
+        <div class="grid-2">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Ședință de strategie marketing">
+            <div>
+                <h2>De ce să ne alegi?</h2>
+                <p>Abordăm fiecare proiect ca pe propriul nostru business. Monitorizăm constant tendințele pieței și comportamentul consumatorilor pentru a adapta mesajele brandului tău în timp real.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PulseReach Marketing SRL. Toate drepturile rezervate.</p>
+    </footer>
+</body>
+</html>
