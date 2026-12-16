@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseReach Marketing - Intro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">PulseReach</a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Intro</a></li>
+                <li><a href="despre.html">Despre Noi</a></li>
+                <li><a href="servicii.html">Servicii</a></li>
+                <li><a href="tarife.html">Tarife</a></li>
+                <li><a href="portofoliu.html">Portofoliu</a></li>
+                <li><a href="echipa.html">Echipa</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="text-align: center; padding: 60px 20px;">
+        <h1>PulseReach Marketing: Accelerăm creșterea afacerii tale în mediul digital</h1>
+        <p>Suntem o agenție de marketing digital orientată spre rezultate, creată special pentru a ajuta start-up-urile și IMM-urile să își construiască o prezență online memorabilă. Combinăm analiza datelor economice cu strategii creative de promovare pentru a maximiza rata de conversie și a transforma vizitatorii în clienți fideli.</p>
+        <br>
+        <a href="servicii.html" class="btn">Descoperă Serviciile Noastre</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PulseReach Marketing SRL. Proiect Informatică Economică.</p>
+    </footer>
+</body>
+</html>
